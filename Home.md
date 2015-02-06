@@ -1,8 +1,9 @@
 We have developed an extension for the [Integrated Genome Browser](http://bioviz.org/igb/), a widely used tool for the visualization and analyzes of genomic data, which maps and visualizes genomic regions in molecular interactions structures (protein-protein, protein-DNA, protein-RNA and protein-small molecule interactions) and allows the researcher to make educated guesses about the functional impact of somatic mutations.
 
-[![IGB MI Bundle](http://img.youtube.com/vi/CW6bqZEFNI4/0.jpg)](http://www.youtube.com/watch?v=CW6bqZEFNI4)
+If our online repository is not reachable, it is possible to download a copy from [https://github.com/CRUiit/igb-mi-bundle/releases](https://github.com/CRUiit/igb-mi-bundle/releases): the release archive contains a copy of the repository that stores the MI Bundle for IGB. It can be used when the online repository cannot be reached (as seen on the video bellow).
 
-If our online repository is not reachable, it is possible to download a copy from [https://github.com/CRUiit/igb-mi-bundle/releases](https://github.com/CRUiit/igb-mi-bundle/releases): the release archive contains a copy of the repository that stores the MI Bundle for IGB. It can be used when the online repository cannot be reached.
+[![IGB MI Bundle](http://img.youtube.com/vi/7Q-CQtlbB2o/0.jpg)](http://www.youtube.com/watch?v=7Q-CQtlbB2o)
+
 
 To use it:
 
